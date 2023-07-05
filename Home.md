@@ -1,5 +1,7 @@
 # Welcome To The Cardio-Guard Wiki
 
+## Team Members
+
 |                                   |                                    |
 | --------------------------------- | ---------------------------------- |
 | <img src="https://avatars.githubusercontent.com/u/76553740?v=4" alt="Team Member 1" width="150" height="150">  | <img src="https://avatars.githubusercontent.com/u/68232532?v=4" alt="Team Member 2" width="150" height="150">  |
