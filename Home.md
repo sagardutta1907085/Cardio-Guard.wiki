@@ -1,6 +1,6 @@
 # Welcome To The Cardio-Guard Wiki
 
-| Team Members                                                                           |
+| Team Members                                       |                                    |
 | ------------------------------------------------- | ------------------------------------------------- |
 | ![Team Member 1](https://avatars.githubusercontent.com/u/76553740?v=4)  | ![Team Member 2](https://avatars.githubusercontent.com/u/68232532?v=4)  |
 | **Name:** Al-Mahamud                              | **Name:** Sagar                                   |
