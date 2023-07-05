@@ -24,13 +24,17 @@
 
 # Task Distribution
 
-Here is the distribution of tasks among team members for the Cardio-Guard project:
+# Task Board
 
-- **User Interface Design**: Assigned to @UI-Designer
-- **Backend Development**: Assigned to @Backend-Developer
-- **Frontend Development**: Assigned to @Frontend-Developer
-- **Database Management**: Assigned to @Database-Manager
-- **Testing and Quality Assurance**: Assigned to @QA-Engineer
-- **Documentation**: Assigned to @Documenter
+## To Do
+- [ ] Task 1
+- [ ] Task 2
+- [ ] Task 3
 
-Feel free to reach out to the respective team members for any questions or updates related to their tasks.
+## In Progress
+- [ ] Task 4
+- [ ] Task 5
+
+## Done
+- [x] Task 6
+- [x] Task 7
