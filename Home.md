@@ -26,3 +26,8 @@
 
 # Important Links
 
+- [Cardio-Guard Features](Features.md)
+- [Task Board](TaskBoard.md)
+- [Documentation](Documentation.md)
+
+
