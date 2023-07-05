@@ -2,7 +2,7 @@
 
 |                                   |                                    |
 | --------------------------------- | ---------------------------------- |
-| ![Team Member 1](https://avatars.githubusercontent.com/u/76553740?v=4)  | ![Team Member 2](https://avatars.githubusercontent.com/u/68232532?v=4)  |
+| <img src="https://avatars.githubusercontent.com/u/76553740?v=4" alt="Team Member 1" width="150" height="150">  | <img src="https://avatars.githubusercontent.com/u/68232532?v=4" alt="Team Member 2" width="150" height="150">  |
 | **Name:** Al-Mahamud              | **Name:** Sagar                    |
 | **Roll:** 1907082                 | **Roll:** 1907085                  |
 | **GitHub Profile:** [Mahamud](https://github.com/Al-Mahamud) | **GitHub Profile:** [Sagar](https://github.com/sagardutta1907085) |
