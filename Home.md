@@ -1,6 +1,5 @@
 # Welcome To The Cardio-Guard Wiki
 
-![Team Member]
 
 <img src="https://avatars.githubusercontent.com/u/76553740?v=4" alt="Team Member 1" width="200" height="200">
 - **Name:** Al-Mahamud
