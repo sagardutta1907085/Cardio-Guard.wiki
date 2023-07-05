@@ -22,4 +22,15 @@
 - Edit and update: Users can edit and update their recorded blood pressure and heart rate readings if necessary.
 - Delete: Users have the ability to delete specific blood pressure and heart rate records from their profile if desired.
 
-## Task Distributions
+# Task Distribution
+
+Here is the distribution of tasks among team members for the Cardio-Guard project:
+
+- **User Interface Design**: Assigned to @UI-Designer
+- **Backend Development**: Assigned to @Backend-Developer
+- **Frontend Development**: Assigned to @Frontend-Developer
+- **Database Management**: Assigned to @Database-Manager
+- **Testing and Quality Assurance**: Assigned to @QA-Engineer
+- **Documentation**: Assigned to @Documenter
+
+Feel free to reach out to the respective team members for any questions or updates related to their tasks.
