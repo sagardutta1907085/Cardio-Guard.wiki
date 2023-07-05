@@ -21,3 +21,5 @@
 - Integration with wearables and health devices: The system can integrate with compatible wearables and health monitoring devices to automatically import data and enhance tracking capabilities.
 - Edit and update: Users can edit and update their recorded blood pressure and heart rate readings if necessary.
 - Delete: Users have the ability to delete specific blood pressure and heart rate records from their profile if desired.
+
+## Task Distributions
