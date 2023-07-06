@@ -1,4 +1,4 @@
-UI MockUps
+
 ![mc4](https://github.com/sagardutta1907085/Cardio-Guard/assets/68232532/5cad9334-c9ee-4075-9c85-d7dda6097c0d)
 ![mc2](https://github.com/sagardutta1907085/Cardio-Guard/assets/68232532/1471361d-7e4c-4d30-ae55-b3a4fcec2202)
 ![mc3](https://github.com/sagardutta1907085/Cardio-Guard/assets/68232532/3718e864-6b52-47ae-ab13-3e22a6faf935)
