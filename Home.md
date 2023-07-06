@@ -10,7 +10,7 @@
 | **GitHub Profile:** [Mahamud](https://github.com/Al-Mahamud) | **GitHub Profile:** [Sagar](https://github.com/sagardutta1907085) |
 
 ## Cardio Guard
-- User account creation: Users can create their own accounts to access the Cardio-Guard system.
+- Cardio-Guard is a comprehensive health monitoring system that enables users to track and manage their blood pressure and heart rate. With features like user account creation, data visualization, reminders, and integration with wearables, Cardio-Guard empowers individuals to take control of their cardiovascular health.
 
 ## Features
 
