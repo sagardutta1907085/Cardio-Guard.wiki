@@ -29,11 +29,11 @@
 * [Here](https://github.com/users/sagardutta1907085/projects/1) **is the work distribution.**
 # Important Links
 
-- [Cardio-Guard Features](https://github.com/sagardutta1907085/Cardio-Guard.wiki.git)
-- [Task Board](TaskBoard.md)
-- [Documentation](Documentation.md)
-- [Cardio-Guard Features](Features.md)
-- [Task Board](TaskBoard.md)
-- [Documentation](Documentation.md)
+- [Final Project Demo](https://github.com/sagardutta1907085/Cardio-Guard/wiki/Final-Project-Demo)
+- [JavaDocs](https://github.com/sagardutta1907085/Cardio-Guard/wiki/JavaDocs)
+- [Story Book](https://github.com/sagardutta1907085/Cardio-Guard/wiki/Story-Book)
+- [Testing Video](https://github.com/sagardutta1907085/Cardio-Guard/wiki/Testing-Video)
+- [UI MockUps](https://github.com/sagardutta1907085/Cardio-Guard/wiki/UI-MockUps)
+- [UML Diagram](https://github.com/sagardutta1907085/Cardio-Guard/wiki/UML-Diagram)
 
 
