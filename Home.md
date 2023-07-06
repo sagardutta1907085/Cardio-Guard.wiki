@@ -29,6 +29,9 @@
 * [Here](https://github.com/users/sagardutta1907085/projects/1) **is the work distribution.**
 # Important Links
 
+- [Cardio-Guard Features](https://github.com/sagardutta1907085/Cardio-Guard.wiki.git)
+- [Task Board](TaskBoard.md)
+- [Documentation](Documentation.md)
 - [Cardio-Guard Features](Features.md)
 - [Task Board](TaskBoard.md)
 - [Documentation](Documentation.md)
