@@ -26,7 +26,7 @@
 - Delete: Users have the ability to delete specific blood pressure and heart rate records from their profile if desired.
 
 # Task Distributions
-
+**Here** [Mahamud](https://github.com/Al-Mahamud) | **GitHub Profile:** [Sagar](https://github.com/sagardutta1907085)
 # Important Links
 
 - [Cardio-Guard Features](Features.md)
